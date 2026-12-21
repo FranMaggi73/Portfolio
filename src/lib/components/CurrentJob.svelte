@@ -26,13 +26,13 @@
     <Flow steps={job.flow.steps} label={job.flow.title} />
   </div>
 
-  <div class="challenges">
-    <h4>{job.challenges.title}</h4>
+  <div class="modules">
+    <h4>{job.modules.title}</h4>
     <dl>
-      {#each job.challenges.items as challenge (challenge.title)}
+      {#each job.modules.items as module (module.title)}
         <div>
-          <dt>{challenge.title}</dt>
-          <dd>{challenge.text}</dd>
+          <dt>{module.title}</dt>
+          <dd>{module.text}</dd>
         </div>
       {/each}
     </dl>
@@ -99,29 +99,36 @@
     text-wrap: balance;
   }
 
-  .challenges {
-    padding: clamp(1.5rem, 4vw, 3rem);
+  .modules {
+    padding: clamp(1.25rem, 3vw, 2rem);
     border-radius: 8px;
     background: var(--surface);
   }
 
-  .challenges dl div {
+  .modules h4 {
+    margin-bottom: 1rem;
+  }
+
+  .modules dl div {
     display: grid;
-    gap: 0.5rem var(--gap);
-    padding-block: 1.5rem;
+    gap: 0.25rem var(--gap);
+    padding-block: 0.875rem;
     border-top: 1px solid var(--line);
   }
 
-  .challenges dl div:last-child {
+  .modules dl div:last-child {
     padding-bottom: 0;
   }
 
-  .challenges dt {
-    font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+  .modules dt {
+    font-size: 1.125rem;
     font-weight: 650;
-    line-height: 1.2;
-    letter-spacing: -0.02em;
-    text-wrap: balance;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  .modules dd {
+    line-height: 1.5;
   }
 
   .areas dl {
@@ -144,8 +151,8 @@
       grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
     }
 
-    .challenges dl div {
-      grid-template-columns: 1fr 1fr;
+    .modules dl div {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
     }
   }
 </style>

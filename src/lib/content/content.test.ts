@@ -20,7 +20,7 @@ describe('contenido', () => {
       j.name,
       j.facts.length,
       j.flow.steps.length,
-      j.challenges.items.length,
+      j.modules.items.length,
       j.areas.length
     ];
     expect(key(en)).toEqual(key(es));

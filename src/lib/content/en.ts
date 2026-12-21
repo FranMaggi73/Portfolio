@@ -104,51 +104,68 @@ export const en: Content = {
       flow: {
         title: 'An order, end to end',
         steps: [
-          'Appointment with WhatsApp reminder',
-          'Prescription',
+          'Customer and prescription',
           'Lenses and products',
-          'Discounts, installments and insurance',
-          'Envelope with QR code'
+          'Quote and payment',
+          'Initial check',
+          'Workshop assembly',
+          'Final check and delivery'
         ]
       },
-      challenges: {
-        title: 'The hardest problems I solved',
+      modules: {
+        title: 'The main modules',
         items: [
           {
-            title: 'A schedule everyone sees instantly',
-            text: 'Several people book appointments at the same time. Changes, the waiting room and connected users update on every screen over WebSocket, with no reloading.'
+            title: 'New order',
+            text: 'My first major piece of work and the system’s central screen. It brings together customer, prescription, lenses and products, and compares quotes across payment methods, installments, discounts and health insurance.'
           },
           {
-            title: 'Payments that add up to the cent',
-            text: 'An order can combine cash, bank transfer, installments, discounts and health insurance. The system works out the surcharge or credit for each part and adjusts rounding so no stray balances remain.'
+            title: 'Order management',
+            text: 'Every order tracked by status, from entry to delivery, with role-based permissions, batch actions, prioritized alerts and real-time updates.'
           },
           {
-            title: 'From card PDF to reconciliation',
-            text: 'The admin team drops in settlement PDFs and the system links payments to their card slips. Anything that does not match is left for review. Cards and bank accounts are reconciled there too.'
+            title: 'Appointments',
+            text: 'I rebuilt the schedule: shared in real time, with overbooking, a waiting room and confirmation by phone or WhatsApp. An order can be opened from the appointment with its details already filled in.'
+          },
+          {
+            title: 'Lenses and stock',
+            text: 'A price matrix drawn on Canvas to edit many prescriptions at once, with bulk price increases, stock and lab lenses, and stock movements.'
+          },
+          {
+            title: 'Treasury',
+            text: 'Reads card settlement PDFs, links each payment to its card slip and sets aside anything that needs manual review. Includes card slip submission and payment reversals.'
+          },
+          {
+            title: 'Medical fees',
+            text: 'Works out what each doctor is owed by type of order, lets staff review and correct it before settling, and can reverse a whole settlement if needed.'
+          },
+          {
+            title: 'Medical sales reps',
+            text: 'I rebuilt the module: a profile for each doctor with visits, updates and account statement, reports, WhatsApp notices, and envelope delivery with QR codes, photos and map tracking.'
           }
         ]
       },
-      areasTitle: 'What I worked on',
+      areasTitle: 'I also worked on',
       areas: [
         {
-          title: 'Orders and workshop',
-          text: 'Every order tracked by status, with batch actions, prioritized alerts, printing and payments. The list updates itself when something changes.'
+          title: 'Bank reconciliation',
+          text: 'Staff tick off the transactions on the bank statement and the system shows how much is left to balance. Bank fees and taxes are recorded in the same step.'
+        },
+        {
+          title: 'Combined payments',
+          text: 'Cash, bank transfer, installments, discounts and health insurance in a single order, with surcharges, credits and rounding adjustments.'
         },
         {
           title: 'Built-in WhatsApp',
           text: 'Chat inside the system with images, audio and documents, plus appointment reminders and order sharing.'
         },
         {
-          title: 'Lenses and stock',
-          text: 'A price matrix drawn on Canvas to edit many prescriptions at once, bulk price increases and stock movements.'
-        },
-        {
-          title: 'PAMI and health insurance',
+          title: 'Health insurance',
           text: 'Document scanning, Excel spreadsheet imports, plan validation and payment records.'
         },
         {
-          title: 'Doctors and sales reps',
-          text: 'Medical fee settlements, records with visits and updates, and tracking of envelope deliveries.'
+          title: 'Surveys and reminders',
+          text: 'Satisfaction surveys with a results viewer, and internal reminders with groups, urgency levels and PDF files.'
         },
         {
           title: 'Architecture and quality',

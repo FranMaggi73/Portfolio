@@ -104,51 +104,68 @@ export const es: Content = {
       flow: {
         title: 'Una orden, de punta a punta',
         steps: [
-          'Turno con aviso por WhatsApp',
-          'Graduación',
+          'Cliente y graduación',
           'Cristales y productos',
-          'Descuentos, cuotas y mutual',
-          'Sobre con código QR'
+          'Presupuesto y pago',
+          'Control inicial',
+          'Armado en taller',
+          'Control final y entrega'
         ]
       },
-      challenges: {
-        title: 'Los problemas más complejos que resolví',
+      modules: {
+        title: 'Los módulos principales',
         items: [
           {
-            title: 'Una agenda que todos ven al instante',
-            text: 'Varias personas dan turnos al mismo tiempo. Los cambios, la sala de espera y los usuarios conectados se actualizan en cada pantalla por WebSocket, sin recargar.'
+            title: 'Nueva orden',
+            text: 'Mi primer gran desarrollo y la pantalla central del sistema. Reúne cliente, graduación, cristales y productos, y compara presupuestos con distintos medios de pago, cuotas, descuentos y mutual.'
           },
           {
-            title: 'Cobros que cierran al centavo',
-            text: 'Una orden puede combinar efectivo, transferencia, cuotas, descuentos y mutual. El sistema calcula el recargo o la bonificación de cada parte y ajusta el redondeo para que no queden saldos sueltos.'
+            title: 'Manejo de órdenes',
+            text: 'Seguimiento de cada orden por estado, desde la carga hasta la entrega, con permisos por rol, acciones en lote, alertas por prioridad y actualización en tiempo real.'
           },
           {
-            title: 'Del PDF de la tarjeta a la conciliación',
-            text: 'Administración arrastra las liquidaciones en PDF y el sistema vincula los pagos con sus cupones. Lo que no coincide queda para revisar. También se concilian tarjetas y cuentas bancarias.'
+            title: 'Turnero',
+            text: 'Rehíce la agenda: compartida en tiempo real, con sobreturnos, sala de espera y confirmación por llamada o WhatsApp. Desde el turno se abre la orden con los datos ya cargados.'
+          },
+          {
+            title: 'Cristales y stock',
+            text: 'Matriz de precios dibujada en Canvas para editar muchas graduaciones a la vez, con aumentos masivos, cristales de stock y de laboratorio, y movimientos de stock.'
+          },
+          {
+            title: 'Tesorería',
+            text: 'Lee las liquidaciones de tarjeta en PDF, vincula cada pago con su cupón y separa lo que hay que revisar a mano. Incluye la presentación de cupones y la anulación de cobranzas.'
+          },
+          {
+            title: 'Honorarios médicos',
+            text: 'Calcula lo que corresponde a cada médico según el tipo de orden, permite revisarlo y corregirlo antes de liquidar, y anular una liquidación completa si hace falta.'
+          },
+          {
+            title: 'Visitador médico',
+            text: 'Rehíce el módulo: ficha de cada médico con visitas, novedades y cuenta corriente, reportes, avisos por WhatsApp y entrega de sobres con QR, foto y seguimiento en un mapa.'
           }
         ]
       },
-      areasTitle: 'En qué trabajé',
+      areasTitle: 'También trabajé en',
       areas: [
         {
-          title: 'Órdenes y taller',
-          text: 'Seguimiento de cada orden por estado, con acciones en lote, alertas por prioridad, impresión y pagos. La lista se actualiza sola cuando algo cambia.'
+          title: 'Conciliación bancaria',
+          text: 'Se tildan los movimientos que figuran en el resumen del banco y el sistema muestra cuánto falta para que cierre. Los gastos e impuestos se registran en el mismo paso.'
+        },
+        {
+          title: 'Cobros combinados',
+          text: 'Efectivo, transferencia, cuotas, descuentos y mutual en una misma orden, con recargos, bonificaciones y ajuste de redondeo.'
         },
         {
           title: 'WhatsApp integrado',
           text: 'Chat dentro del sistema con imágenes, audios y documentos, más recordatorios de turnos y envío de órdenes.'
         },
         {
-          title: 'Cristales y stock',
-          text: 'Matriz de precios dibujada en Canvas para editar muchas graduaciones a la vez, aumentos masivos y movimientos de stock.'
-        },
-        {
-          title: 'PAMI y mutuales',
+          title: 'Mutuales',
           text: 'Escaneo de documentación, importación de planillas de Excel, validación de planes y registro de cobranzas.'
         },
         {
-          title: 'Médicos y visitadores',
-          text: 'Liquidación de honorarios, fichas con visitas y novedades, y seguimiento de la entrega de sobres.'
+          title: 'Encuestas y recordatorios',
+          text: 'Encuestas de satisfacción con un visor de resultados, y recordatorios internos con grupos, urgencia y archivos PDF.'
         },
         {
           title: 'Arquitectura y calidad',

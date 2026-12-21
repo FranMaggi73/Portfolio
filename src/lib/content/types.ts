@@ -26,7 +26,7 @@ export interface CurrentJob {
   facts: { label: string; value: string }[];
   summary: string;
   flow: { title: string; steps: string[] };
-  challenges: { title: string; items: { title: string; text: string }[] };
+  modules: { title: string; items: { title: string; text: string }[] };
   areasTitle: string;
   areas: { title: string; text: string }[];
 }
