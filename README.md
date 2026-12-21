@@ -1,22 +1,27 @@
-## Developing
+# Portafolio de Francisco Maggi
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+Sitio estático en español (`/`) e inglés (`/en`), hecho con SvelteKit y Svelte 5.
+Publicado en https://portfolio-ilx4.vercel.app
 
-```bash
-npm run dev
+## Desarrollo
 
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
+Requiere Node.js 22 o superior y pnpm.
 
 ```bash
-npm run build
+pnpm install
+pnpm dev
 ```
 
-You can preview the production build with `npm run preview`.
+| Comando      | Qué hace                                   |
+| ------------ | ------------------------------------------ |
+| `pnpm build` | Genera el sitio                            |
+| `pnpm check` | Revisa los tipos                           |
+| `pnpm lint`  | Revisa formato y estilo                    |
+| `pnpm test`  | Compara el contenido entre los dos idiomas |
 
-> To deploy your app, you may need to install an [adapter](https://kit.svelte.dev/docs/adapters) for your target environment.
+## Cambiar el contenido
+
+Los textos están en `src/lib/content/es.ts` y `src/lib/content/en.ts`. Para agregar un
+proyecto, sumalo a `projects.items` en los dos archivos, con el mismo `id`.
+
+Los CV son `static/CV-Francisco-Maggi-ES.pdf` y `static/CV-Francisco-Maggi-EN.pdf`.

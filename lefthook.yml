@@ -2,10 +2,8 @@ pre-commit:
   parallel: true
   commands:
     check-svelte:
-      root: true
-      glob: "**/*.{js,ts,jsx,tsx,svelte}"
-      run: pnpm check --files {staged_files}
+      glob: '**/*.{js,ts,svelte}'
+      run: pnpm check
     lint:
-      root: true
-      glob: "**/*.{js,ts,jsx,tsx,svelte}"
-      run: pnpm eslint --fix --no-error-on-unmatched-pattern {staged_files}
+      glob: '**/*.{js,ts,svelte}'
+      run: pnpm eslint --no-error-on-unmatched-pattern {staged_files}

@@ -1,3 +1,5 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/" }]
+  "redirects": [
+    { "source": "/CV.pdf", "destination": "/CV-Francisco-Maggi-EN.pdf", "permanent": false }
+  ]
 }
