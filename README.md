@@ -5,7 +5,7 @@ Publicado en https://portfolio-ilx4.vercel.app
 
 ## Desarrollo
 
-Requiere Node.js 22 o superior y pnpm.
+Requiere Node.js 22.18 o superior y pnpm.
 
 ```bash
 pnpm install
