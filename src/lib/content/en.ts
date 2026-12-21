@@ -96,7 +96,7 @@ export const en: Content = {
         { label: 'Contract', value: 'Freelance, Córdoba' },
         {
           label: 'Technologies',
-          value: 'Vue 3, TypeScript, Pinia, Vuetify, Harbour, WebSocket, Vitest'
+          value: 'Vue 3, TypeScript, Pinia, Vuetify, Harbour, Laravel, WebSocket, Vitest'
         }
       ],
       summary:
@@ -126,6 +126,10 @@ export const en: Content = {
           {
             title: 'Appointments',
             text: 'I rebuilt the schedule: shared in real time, with overbooking, a waiting room and confirmation by phone or WhatsApp. An order can be opened from the appointment with its details already filled in.'
+          },
+          {
+            title: 'Claude integration (MCP)',
+            text: 'An MCP server for querying the system from Claude: available lenses, order status or appointments. Staff sign in with their own account through OAuth and see only what their role allows.'
           },
           {
             title: 'Lenses and stock',

@@ -96,7 +96,7 @@ export const es: Content = {
         { label: 'Modalidad', value: 'Freelance, Córdoba' },
         {
           label: 'Tecnologías',
-          value: 'Vue 3, TypeScript, Pinia, Vuetify, Harbour, WebSocket, Vitest'
+          value: 'Vue 3, TypeScript, Pinia, Vuetify, Harbour, Laravel, WebSocket, Vitest'
         }
       ],
       summary:
@@ -126,6 +126,10 @@ export const es: Content = {
           {
             title: 'Turnero',
             text: 'Rehíce la agenda: compartida en tiempo real, con sobreturnos, sala de espera y confirmación por llamada o WhatsApp. Desde el turno se abre la orden con los datos ya cargados.'
+          },
+          {
+            title: 'Integración con Claude (MCP)',
+            text: 'Servidor MCP para consultar el sistema desde Claude: cristales disponibles, estado de una orden o turnos. Cada empleado entra con su usuario por OAuth y ve solo lo que su rol permite.'
           },
           {
             title: 'Cristales y stock',
